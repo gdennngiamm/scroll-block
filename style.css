@@ -170,3 +170,11 @@ footer{flex-direction:column}.mark{width:30px;height:30px}
 @media(max-width:860px){#install.setup{grid-template-columns:1fr}}
 @media(max-width:720px){#how .rules{grid-template-columns:1fr}#how .rule.big{grid-row:auto}#how .pause-rule{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){#how .rule,#install .browser{transition:none}}
+
+/* Big rule becomes a wide banner so it does not carry empty space */
+#how .rule.big{grid-column:1/-1;grid-row:auto;flex-direction:row;align-items:center;justify-content:flex-start;gap:clamp(18px,3vw,44px);flex-wrap:wrap}
+#how .rule.big .fig{font-size:clamp(64px,10vw,132px)}
+#how .rule.big .word{margin-bottom:0}
+#how .rule.big p{max-width:52ch}
+#how .rules{grid-template-columns:1fr 1fr}
+@media(max-width:720px){#how .rule.big{flex-direction:column;align-items:flex-start}}
