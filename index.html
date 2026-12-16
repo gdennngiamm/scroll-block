@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scroll Block — A stopping point for Instagram</title>
+<meta name="description" content="Choose when to take a 15-minute break from Instagram. Try the interactive demo and download Scroll Block for Chrome.">
+<link rel="stylesheet" href="style.css">
+<script defer src="demo.js"></script>
+</head>
+<body>
+<header><a href="#top" class="brand"><i class="mark" aria-hidden="true"></i>Scroll Block</a>
+<nav><a href="#how">How it works</a><a href="#mobile">Mobile</a><a class="pill" href="#install">Get Scroll Block</a></nav></header>
+<main id="top">
+<section class="hero">
+<div class="copy">
+<h1><span id="headline">Ten posts.</span><br>Then a pause.</h1>
+<p>Pick your limit for Instagram posts and Reels. When you reach it, the feed pauses for 15 minutes. Messages stay open.</p>
+<div class="actions"><a class="pill primary" href="downloads/Scroll-Block.zip" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download for Chrome</a>
+<button id="try"><span aria-hidden="true">▶</span> Watch demo</button></div>
+<a href="#install" class="guide">Installation guide <span aria-hidden="true">↓</span></a>
+</div>
+<div id="demo" role="group" aria-label="Interactive preview of the final posts" tabindex="-1">
+<div class="phone">
+<div class="screen">
+<div class="strip">
+<article><img src="art/coast.svg" alt="A sailboat off a sunlit Mediterranean cliff"><img class="actor boat" src="art/boat.svg" alt=""><div><b>@slowcoast</b><p>Last sail of the day.</p></div></article>
+<article><img src="art/summit.svg" alt="A red cable car above alpine slopes"><img class="actor gondola" src="art/gondola.svg" alt=""><div><b>@alpineclub</b><p>Above the clouds.</p></div></article>
+<article><img src="art/dunes.svg" alt="A balloon sailing across the desert at sunset"><img class="actor balloon" src="art/balloon.svg" alt=""><div><b>@outofrange</b><p>One quiet evening.</p></div></article>
+</div>
+<div class="island"></div>
+<div class="topline"><b>Reels</b><span id="count">8 / 10 posts</span></div>
+<svg class="icons" viewBox="0 0 24 110" aria-hidden="true"><path d="M12 21 3 12C-3 4 7-1 12 6 17-1 27 4 21 12Z M21 52A9.5 9.5 0 1 0 16 57L22 59Z M2 84 22 80 15 101 11 91 2 84 22 80 11 91"/></svg>
+<div id="pause" hidden><i class="mark"></i><h2>Time for a break.</h2><p>You’ve seen 10 posts.<br>Messages stay open. Back in</p><strong id="timer">15:00</strong><button id="replay">Replay demo</button></div>
+</div>
+</div>
+<div class="controls"><button id="play" aria-label="Play demo">▶</button><div class="track" aria-hidden="true"><i></i><i></i><i></i><i></i></div><button id="next" aria-label="Next post">↓</button></div>
+<label class="limit">Demo limit <input id="limit" type="number" min="1" max="100" value="10" required> posts</label><span id="announcement" class="sr" aria-live="polite"></span>
+</div>
+</section>
+<section id="how" class="panel"><h2>What counts?</h2>
+<div class="columns"><div><strong>2 seconds</strong><p>Keep a photo in view or let a video play for two seconds. A quick scroll past it doesn’t count.</p></div>
+<div><strong>Your limit</strong><p>Photos, videos and Reels share one count. A carousel counts once, even if you see every slide.</p></div>
+<div><strong>15 minutes</strong><p>The feed pauses at your limit. A refresh won’t skip the break. When the timer ends, the counter resets.</p></div></div></section>
+<section id="install" class="detail"><div><h2>Set up Chrome.</h2><a class="pill primary" href="downloads/Scroll-Block.zip" download>Download extension</a></div>
+<ol><li>Extract the ZIP into a folder you’ll keep.</li><li>In Chrome, open <b>Extensions → Manage Extensions</b> and turn on <b>Developer mode</b>.</li><li>Choose <b>Load unpacked</b> and select the folder containing <code>manifest.json</code>.</li><li>Refresh Instagram. Click <b>Scroll Block</b> in the Chrome Extensions menu to change the default of 10 posts.</li></ol></section>
+<section id="mobile" class="detail"><h2>On your phone.</h2><div><p>The Android and iPhone preview opens Instagram’s website inside Scroll Block. The limit applies only in that viewer. The separate Instagram app is unaffected.</p><p>The mobile preview is in development. There’s no app store download yet.</p></div></section>
+</main>
+<footer><span>Scroll Block</span><span>Your count stays on this device.</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
+
