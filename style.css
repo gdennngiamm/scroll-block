@@ -178,3 +178,5 @@ footer{flex-direction:column}.mark{width:30px;height:30px}
 #how .rule.big p{max-width:52ch}
 #how .rules{grid-template-columns:1fr 1fr}
 @media(max-width:720px){#how .rule.big{flex-direction:column;align-items:flex-start}}
+
+@media(max-width:720px){#how .rules{grid-template-columns:1fr}#how .pause-rule{flex-direction:column;align-items:flex-start}}
