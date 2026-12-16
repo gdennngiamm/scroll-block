@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 820"><defs><linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#1166a4"/><stop offset="1" stop-color="#b9ede0"/></linearGradient><filter id="grain"><feTurbulence baseFrequency=".5" numOctaves="3" stitchTiles="stitch"/></filter></defs><path fill="url(#sky)" d="M0 0H400V820H0Z"/><defs><pattern id="water" width="112" height="33" patternUnits="userSpaceOnUse"><path d="M4 5h33M57 27h15M75 16h28M36 22h9" stroke="#d6ffff" stroke-width="2" opacity=".54"/></pattern><g id="house"><path fill="#ffefce" d="M0 0h29v28H0Z"/><path fill="#eda573" d="M0 0h10v28H0Z"/><path fill="#b5482b" d="M-2 0 6-8h19l7 8Z"/><path fill="#21455a" d="M14 6h4v7h-4zm8 0h4v7h-4zm-7 13h7v9h-7Z"/></g></defs>
+<circle cx="285" cy="281" r="69" fill="#fff6cb"/>
+<path fill="#92c4cd" d="M0 380L75 315 180 350 240 339 291 348 400 307V437H0"/>
+<path fill="#508fab" d="M400 353l-60 20-45 4-32 16-55 10-7 20h199Z"/>
+<path fill="#126aa1" d="M0 406h400v414H0Z"/>
+<path fill="#009eb4" d="M0 467Q170 428 400 470V820H0Z"/>
+<path fill="#35c8c4" d="M0 460Q360 514 27 556T400 633V820H0Z"/>
+<path fill="url(#water)" d="M0 406H400V690H0Z"/>
+<path fill="#213f52" d="M0 206L61 268 97 356 182 402 159 429 181 452 0 501Z"/>
+<path fill="#f6af6c" d="M0 290L112 349 187 402 152 414 145 444 73 450 57 482 0 503Z"/>
+<path fill="#c4654d" d="M0 330l68 62-19 65 39-48 38 4-9 27-58 24-18 25L0 500Z"/>
+<use href="#house" x="-6" y="265"/><use href="#house" x="17" y="286"/><use href="#house" x="40" y="302"/><use href="#house" x="63" y="314"/><use href="#house" x="86" y="324"/><use href="#house" x="109" y="339"/><use href="#house" x="132" y="359"/><use href="#house" x="-6" y="295"/><use href="#house" x="17" y="313"/><use href="#house" x="40" y="325"/><use href="#house" x="63" y="336"/><use href="#house" x="86" y="349"/><use href="#house" x="109" y="368"/><use href="#house" x="132" y="390"/>
+
+<path d="M204 214q8-2 12 5 1-9 12-10m-52 29q6-1 9 3 2-6 9-6m45-46q5 0 6 4 4-6 9-6" stroke="#17324c" stroke-width="2.5" fill="none"/>
+<path fill="#083956" d="M0 510Q110 570 182 654L310 655 400 618V820H0Z"/>
+<path fill="#095761" d="M0 485Q50 512 45 595Q102 550 135 590L78 630Q233 610 208 727L0 700Z"/>
+<path fill="#092638" d="M0 580Q40 580 54 643Q133 601 205 692T400 629V820H0Z"/><path d="M0 0H400V820H0Z" filter="url(#grain)" opacity=".1"/></svg>
+
