@@ -106,3 +106,19 @@ input.onchange = () => {
 };
 configure();
 
+
+/* Theme: dark is the default; the bar button switches data-theme and remembers it. */
+(function(){
+  var root=document.documentElement, KEY='scroll-block-theme';
+  try{var saved=localStorage.getItem(KEY); if(saved==='light'||saved==='dark'){root.setAttribute('data-theme',saved);} }catch(e){}
+  function sync(btn){btn.setAttribute('aria-pressed', root.getAttribute('data-theme')==='light'?'true':'false');}
+  Array.prototype.forEach.call(document.querySelectorAll('.theme-toggle'), function(btn){
+    sync(btn);
+    btn.addEventListener('click', function(){
+      var next = root.getAttribute('data-theme')==='light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try{localStorage.setItem(KEY, next);}catch(e){}
+      sync(btn);
+    });
+  });
+})();
