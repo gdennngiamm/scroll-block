@@ -64,10 +64,8 @@ h2{font-size:clamp(34px,4vw,52px);font-weight:500;line-height:1.1;letter-spacing
 ol{padding-left:21px;margin:0}
 li{padding-left:6px}
 footer{font-size:14px;padding:55px 0 30px;gap:12px;flex-wrap:wrap}
-@media(prefers-color-scheme:light){
-:root{color-scheme:light;--bg:#fff;--ink:#0f1319;--body:#3f4653;--card:#f5f6f8;--raised:#eceef2}
+[data-theme="light"]{color-scheme:light;--bg:#fff;--ink:#0f1319;--body:#3f4653;--card:#f5f6f8;--raised:#eceef2}
 .phone{box-shadow:0 0 0 2px #747982,0 0 0 4px #35383e,0 20px 60px #10182832}
-.track i:not(.on){background:#cad0d9}}
 @media(max-width:920px){
 .hero,.detail,.columns{grid-template-columns:1fr;gap:36px}
 .copy{text-align:center}.copy>p,.guide{margin-inline:auto}.actions{justify-content:center}
@@ -180,3 +178,11 @@ footer{flex-direction:column}.mark{width:30px;height:30px}
 @media(max-width:720px){#how .rule.big{flex-direction:column;align-items:flex-start}}
 
 @media(max-width:720px){#how .rules{grid-template-columns:1fr}#how .pause-rule{flex-direction:column;align-items:flex-start}}
+
+/* Theme toggle in the bar */
+.theme-toggle{width:44px;min-height:44px;padding:0;border-radius:99px;background:var(--raised);justify-content:center;transition:transform .24s cubic-bezier(.16,1,.3,1)}
+.theme-toggle svg{width:18px;stroke:var(--ink)}
+/* The miniature phone screens stay dark in both themes, by definition */
+[data-theme="light"] #how .mini-pause{background:#15181e;color:#f2f4f7}
+[data-theme="light"] #how .mini-pause span{color:#b7bec9}
+[data-theme="light"] #how .mini-pause .mark:before,[data-theme="light"] #how .mini-pause .mark:after{background:#fff}
