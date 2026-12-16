@@ -133,3 +133,40 @@ footer{flex-direction:column}.mark{width:30px;height:30px}
 @keyframes ride{from{transform:translate(-10%,-1.79%)}to{transform:translate(14%,2.51%)}}
 @keyframes rise{from{transform:translate(-3%,5%)}to{transform:translate(6%,-5%)}}
 
+
+/* --- Sections two and three: distinct shapes, numerals as the visual event --- */
+#how.counts{max-width:none;margin:clamp(52px,8vw,110px) 0 0;padding:clamp(30px,6vw,80px) clamp(20px,6vw,88px);background:var(--raised);border-radius:0}
+#how h2{font-size:clamp(32px,5vw,60px);line-height:1.02;letter-spacing:-.04em;margin:0 0 clamp(22px,3.4vw,40px);max-width:16ch}
+#how .rules{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(14px,2vw,24px);align-items:stretch}
+#how .rule{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;gap:4px}
+#how .rule.big{grid-row:span 2;justify-content:flex-end}
+#how .fig{display:block;font-size:clamp(52px,8vw,112px);line-height:.9;letter-spacing:-.05em;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:500}
+#how .word{display:block;font-size:13px;font-weight:500;color:var(--body);margin-bottom:12px}
+#how h3{font-size:15px;font-weight:600;margin:0 0 4px}
+#how p{margin:0;color:var(--body);max-width:36ch}
+#how .pause-rule{flex-direction:row;align-items:center;justify-content:space-between;gap:clamp(12px,2vw,20px);flex-wrap:wrap}
+#how .pause-rule>div:first-child{min-width:180px;flex:1}
+#how .mini-pause{background:var(--bg);border-radius:16px;padding:16px 18px;display:grid;gap:6px;justify-items:center;color:var(--ink);font-size:12px;text-align:center;min-width:132px}
+#how .mini-pause .mark{width:22px;height:22px}
+#how .mini-pause b{font-size:13px;font-weight:600}
+#how .mini-pause span{color:var(--body);font-variant-numeric:tabular-nums}
+
+#install.setup{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(22px,4vw,60px);align-items:start;padding:clamp(44px,7vw,104px) clamp(20px,6vw,88px) clamp(40px,6vw,72px);border-radius:0}
+#install h2{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.025em;line-height:1.1;margin:0 0 20px}
+#install .setup-note{font-size:13px;color:var(--body);margin:12px 0 0;max-width:26ch}
+#install .browser{background:var(--card);border-radius:22px;overflow:hidden;margin:0 0 22px}
+#install .browser-bar{display:flex;align-items:center;gap:6px;padding:12px 14px;background:var(--raised)}
+#install .browser-bar>span{width:9px;height:9px;border-radius:999px;background:var(--body);opacity:.45}
+#install .browser-bar .url{margin-left:10px;flex:1;background:var(--bg);border-radius:999px;padding:6px 12px;font-size:11px;color:var(--body)}
+#install .browser-panel{padding:16px 18px;display:grid;gap:12px}
+#install .row{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:500;color:var(--ink)}
+#install .switch{width:38px;height:22px;border-radius:999px;background:var(--blue);position:relative;display:inline-block}
+#install .switch i{position:absolute;top:3px;right:3px;width:16px;height:16px;border-radius:999px;background:#fff}
+#install .ext-card{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--raised);border-radius:16px;padding:12px 14px;font-size:13px;color:var(--ink)}
+#install .ghost-btn{background:var(--blue);color:#fff;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:500}
+#install ol{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--body)}
+#install ol b{color:var(--ink);font-weight:600}
+#install code{font-size:12px;background:var(--raised);border-radius:6px;padding:1px 5px;color:var(--ink)}
+@media(max-width:860px){#install.setup{grid-template-columns:1fr}}
+@media(max-width:720px){#how .rules{grid-template-columns:1fr}#how .rule.big{grid-row:auto}#how .pause-rule{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){#how .rule,#install .browser{transition:none}}
